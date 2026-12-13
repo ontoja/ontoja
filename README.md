@@ -5,6 +5,8 @@ I'm a developer focused on building Discord bots and plugins for the Minecraft c
 ### 🛠 What I’m working on
 *   **Discord Bots:** Developing advanced bots using `discord.js`.
 *   **Minecraft Development:** Creating custom plugins in `Java`.
+*   **Websites:** Creating beautiful websites in `Next.js`.
+
 ### 💻 Technologies I use
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
